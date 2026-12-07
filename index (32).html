@@ -1,0 +1,122 @@
+<!------ IDENTIFICAÇÃO DO CABEÇALHO DO HTML ------ PRIMEIRO CÓDIGO DA LP QUE FOI FEITO E TESTADO ----->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta name="description" content="Encontre os melhores achadinhos da internet.">
+        <title>Projeto | Garimpo Delas</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+        <link rel="icon" href="https://i.ibb.co/1tR0yJPt/lp-2.jpg" type="image/png">
+    </head>
+
+<!----- Tudo que está na tag head não aparecem diretamente em tela, aqqui ficma as informações do documento. ------>
+
+<!----- Já a tag body é onde fica todo o conteúdo que aparece na tela do usuário. ------>
+    <body>
+
+
+<!----- A tag header é o cabeçalho, onde fica título, navegação e etc. É a parte visual ----->
+        <header id="topo"> 
+            <h1>Garimpo Delas</h1>
+<!----- A tag nav, define navegação, é uma tag semnântica, ou seja, não tem significado próprio, mas é usada para agrupar links de navegação. ----->
+            <nav aria-label="Navegação principal"> 
+
+<!---- A tag ul, define uma lista não ordenada, em resumo uma lista em marcadores na qual a ordem não importa. A tag li define cada item da lista. ----->
+                <ul>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                </ul>
+            </nav>
+        </header>
+       
+        <main>
+        <!---- A tag main, define o conteúdo principal do documento, ou seja, o conteúdo que é único e central para a página. ----->
+            <section id="hero">
+        <!---- A tag section, define uma seção, ou seja, um agrupamento de conteúdos relacionados. ---->
+            <p>Bem vindo ao Garimpo Delas!</p>
+            <h2>✨ Achadinhos que valem a pena! ✨</h2>
+            <p> Encontre produtos baratinhos de acordo com seu estilo.</p>
+            <a href="#produtos" class="btn-hero">Conferir achadinhos</a>
+            </section>
+
+            <section id="categorias"> 
+                <h2>Categorias</h2>
+                <ul>
+                    <li><a href="#moda">Moda</a></li>
+                    <li><a href="#beleza">Beleza</a></li>
+                    <li><a href="#casa">Casa</a></li>
+                    <li><a href="#eletronicos">Eletrônicos</a></li>
+                </ul>
+                
+            </section>
+
+            <section id="produtos">
+                <h2> Produtos</h2>
+
+    <div class="grid-produtos">
+
+        <article class="card-produto">
+            <img
+                src="https://iili.io/nNH1M0u.md.jpg"
+                alt="Regata básica casual feminina"
+            >
+
+            <div class="card-conteudo">
+                <h3>Regata Básica Casual Feminina</h3>
+
+                <p class="preco">R$ 72,62</p>
+
+                <a
+                    href="https://onelink.shein.com/53/62rmmw222r6k?ismg_ol=96bP0yPhN7e_01_KOC-C"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-comprar"
+                >Ver Achadinho</a>
+            </div>
+        </article>
+
+        <article class="card-produto">
+            <img
+                src="https://iili.io/nNJ9Pff.jpg"
+                alt="Blusa de verão feminina com decote em V"
+            >
+
+            <div class="card-conteudo">
+                <h3>Blusa de Verão Feminina com Decote em V</h3>
+
+                <p class="preco">R$ 55,81</p>
+
+                <a
+                    href="https://onelink.shein.com/53/62rmoh9yd1qn?ismg_ol=Kjr4TyuZ7D6_01_KOC-C"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-comprar"
+                >Ver Achadinho</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+            <section id="sobre">
+                <h2>Sobre</h2>
+                <p>O Garimpo Delas nasceu de uma ideia simples: unir duas coisas que eu gosto, tecnologia e produtinhos da internet.</p>
+
+                <p>Este também é um projeto de desenvolvimento web, criado para colocar em prática meus estudos de HTML, CSS e JavaScript enquanto construo algo real.</p>
+
+                <p>Por aqui, a ideia é  compartilhar produtos interessantes e, quem sabe, transformar pequenos cliques em grandes conquistas. 💻💜 </p>
+            </section>
+            </main>
+
+            <footer>
+                <p>&copy; 2026 Garimpo Delas - Todos os direitos reservados.</p>
+                <a href="#topo">Voltar ao topo</a>
+            </footer>
+    </body>
+</html>
